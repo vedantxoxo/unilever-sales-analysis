@@ -99,18 +99,31 @@ Interactive slicers were added for Year, Category, Brand, Region, Channel, and P
 
 ## Key Insights
 
-Key findings from the analysis:
+1. **Revenue Growth:** Revenue increased by approximately 164% between 2022 and 2024. The corresponding growth in units sold indicates demand-led business expansion.
 
-- [Add your first major finding.]
-- [Add your second major finding.]
-- [Add your third major finding.]
-- [Add your fourth major finding.]
+2. **Category Performance:** Yogurt emerged as the leading category and a major revenue contributor. Maintaining its premium product mix while protecting market share against substitutes is important.
+
+3. **Regional Performance:** PL-South recorded the highest regional sales, although the difference between regions was relatively small. Localized promotional strategies could help strengthen regional performance.
+
+4. **Channel Performance:** Sales were distributed relatively evenly across Retail, E-commerce, and Discount channels, highlighting the importance of a balanced channel strategy.
+
+5. **Promotion Analysis:** Promotion-flagged records did not demonstrate a clear sales uplift. Promotional strategies should be redesigned and evaluated using like-for-like weekly comparisons.
+
+6. **Operational Performance:** Average delivery time was approximately three days. Maintaining delivery efficiency during peak periods and protecting high-performing SKUs through safety stock and timely replenishment can support consistent sales.
 
 ## Business Recommendations
 
-- [Add your first recommendation.]
-- [Add your second recommendation.]
-- [Add your third recommendation.]
+- **Strengthen Leading Categories:** Maintain the strong performance of Yogurt through appropriate pricing, product positioning, and premium offerings.
+
+- **Optimize Channel Strategies:** Promote premium packs through E-commerce, value bundles through Discount channels, and core multipacks through Retail.
+
+- **Improve Promotional Effectiveness:** Redesign promotional campaigns and measure their impact through comparable weekly sales periods.
+
+- **Improve Regional Performance:** Use localized marketing campaigns to strengthen sales in regions with growth potential.
+
+- **Strengthen Inventory Management:** Establish safety stock thresholds for top-performing SKUs and prioritize replenishment to prevent stockouts.
+
+- **Maintain Delivery Efficiency:** Sustain the approximately three-day delivery performance, particularly during periods of high demand.
 
 ## Project Files
 
